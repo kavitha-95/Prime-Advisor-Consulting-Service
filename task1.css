@@ -1,0 +1,627 @@
+.head_1 {
+    background-color: rgb(3, 97, 97) !important;
+}
+
+
+.btn_1 {
+    background-color: rgb(16, 139, 139) !important;
+    color: aliceblue;
+    padding: 4px 10px 4px 10px;
+    border-color: teal !important;
+}
+
+.btn_1:hover {
+    background-color: rgb(53, 143, 143) !important;
+}
+
+.nav_1:hover {
+    text-decoration: underline 2px rgb(19, 202, 202);
+    padding-bottom: 2px;
+    text-underline-offset: 10px;
+}
+
+.nav_2 {
+    color: rgb(161, 211, 211);
+}
+
+.nav_2:hover {
+    text-decoration: underline 2px rgb(19, 202, 202);
+    text-underline-offset: 10px;
+    color: aliceblue;
+}
+
+.btn_2 {
+    color: teal !important;
+    background-color: white !important;
+}
+
+.btn_3 {
+    border: 2px solid white;
+    background-color: teal !important;
+    color: white;
+}
+
+.btn_3:hover {
+    background-color: white !important;
+    color: teal;
+}
+
+.para_1 {
+    color: rgb(3, 97, 97) !important;
+}
+
+.img_1 {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+.img_1:hover {
+    transform: scale(1.03);
+}
+
+.img_2 {
+    padding-top: 200px;
+    position: relative;
+}
+
+.div_1 {
+    background-color: rgb(5, 141, 141);
+    width: 180px;
+    height: 120px;
+    padding-top: 400px;
+    position: absolute;
+    top: 90%;
+    left: 70%;
+    align-items: center;
+}
+
+.span_1 {
+    padding-left: 30px;
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.div_2 {
+    font-size: 17px;
+}
+
+.div_3 {
+    padding-top: 30px;
+}
+
+.para_2 {
+    font-size: 19px;
+}
+
+.para_3 {
+    font-size: 17px;
+}
+
+.div_4 {
+    color: rgb(5, 141, 141);
+}
+
+.div_4:hover {
+    transform: translateY(-5px);
+}
+
+.para_4 {
+    font-size: 20px;
+}
+
+.btn_4 {
+    background-color: rgb(5, 141, 141);
+    width: 200px;
+    /* border: 2px solid white; */
+    background-color: teal !important;
+    color: white !important;
+    /* padding-top: 50px; */
+}
+
+.head_2 {
+    color: rgb(5, 141, 141);
+    text-align: center;
+    margin-top: 100px;
+    /* background-color:rgb(215, 235, 235) ; */
+    background-color: rgb(211, 226, 226);
+    /* width: 300px; */
+    /* margin-left: 520px; */
+}
+
+.maindiv_1 {
+    text-align: center;
+}
+
+.span_2 {
+    color: rgb(5, 141, 141);
+    font-size: 30px;
+}
+
+.span_3 {
+    color: rgb(4, 77, 77);
+    font-size: 30px;
+}
+
+.div_6 {
+    color: rgb(4, 77, 77);
+    font-size: 35px;
+    padding-top: 50px;
+}
+
+.para_5 {
+    /* width: 650px; */
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* .para_6{
+    width: 620px;
+} */
+.btn_5 {
+    background-color: rgb(3, 97, 97) !important;
+    color: white !important;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.btn_5:hover {
+    transform: translatey(-5px);
+}
+
+.btn_6 {
+    background-color: white !important;
+    color: rgb(3, 97, 97) !important;
+    /* border: 2px; */
+    border-color: rgb(3, 97, 97) !important;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.btn_6:hover {
+    background-color: rgb(3, 97, 97) !important;
+    color: white !important;
+    transform: translatey(-5px);
+}
+
+.div_7 {
+    color: rgb(3, 110, 110);
+    margin-top: 60px;
+    font-size: 25px;
+}
+
+.div_7:hover {
+    background-color: rgb(5, 141, 141);
+    color: white;
+}
+
+.head_3 {
+    margin-top: 79px;
+    /* font-size: 25px; */
+}
+
+.div_8 {
+    color: rgb(3, 110, 110);
+    /* margin-top: 10px; */
+    font-size: 25px;
+}
+
+.div_8:hover {
+    background-color: rgb(5, 141, 141);
+    color: white;
+}
+
+.head_5 {
+    color: rgb(3, 110, 110);
+    text-align: center;
+    margin-top: 100px;
+    background-color: rgb(211, 226, 226);
+    width: 110px;
+    /* margin-left: 610px; */
+}
+
+.maindiv_3 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.span_4 {
+    font-size: 30px;
+}
+
+.span_5 {
+    color: rgb(3, 110, 110);
+    font-size: 30px;
+}
+
+.icon_1 {
+    color: rgb(3, 110, 110);
+    font-size: 30px;
+    background-color: rgb(215, 235, 235);
+    width: 50px;
+    margin-top: 80px;
+}
+
+.icon_1:hover {
+    background-color: teal;
+    color: white;
+}
+
+.icon_2 {
+    color: rgb(3, 110, 110);
+    font-size: 20px;
+}
+
+.span_6 {
+    font-size: 20px;
+}
+
+.div_9 {
+    color: rgb(3, 110, 110);
+    font-size: 20px;
+}
+
+.icon_3 {
+    color: rgb(3, 110, 110);
+    /* font-weight: 100px; */
+    transition: transform 0.3s ease;
+}
+
+.icon_3:hover {
+    transform: translateX(5px);
+}
+
+.sec_1 {
+    transition: transform 0.3s ease;
+}
+
+.sec_1:hover {
+    transform: translatey(-5px);
+}
+
+.cls_1 {
+    text-align: center;
+    background-color: rgb(3, 110, 110) !important;
+    /* margin-top: 150px !important; */
+    padding: 10px 0px 10px 0px;
+    transition: transform 0.3s ease;
+    margin-top: 1000px;
+    width: 280px;
+}
+
+/* .btn_7{
+      background-color: rgb(3, 110, 110) !important;
+      /* text-align: center !important; */
+/* margin-top: 100px; */
+/* } */
+
+.cls_1:hover {
+    transform: translatey(-5px);
+}
+
+.head_6 {
+    color: rgb(3, 110, 110);
+    /* margin-top: 200px; */
+    background-color: rgb(195, 211, 211);
+    width: 210px;
+    /* text-align: center; */
+    /* margin-left: 560px; */
+}
+
+.maindiv_4 {
+    text-align: center;
+    font-weight: 200px;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.span_8 {
+    color: rgb(3, 110, 110);
+}
+
+.head_7 {
+    margin-top: 130px;
+    font-size: 40px;
+}
+
+.span_9 {
+    font-size: 40px;
+}
+
+.sec_2 {
+    border: 3px rgb(230, 225, 225) solid;
+    margin-top: 50px;
+    border-top-color: teal;
+    /* border-top: ; */
+}
+
+.para_7 {
+    margin-top: 10px;
+}
+
+.head_8 {
+    color: rgb(3, 110, 110);
+    font-size: 40px;
+}
+
+.head_9 {
+    margin-top: 100px;
+}
+
+.para_8 {
+    width: 300px;
+    margin-top: 30px;
+}
+
+.inp_1 {
+    width: 300px;
+    margin-top: 10px;
+    /* text-align: center; */
+    border-color: white;
+}
+
+.btn_8 {
+    width: 300px;
+    margin-top: 10px;
+    background-color: rgb(3, 110, 110) !important;
+    color: white !important;
+    transition: transform 0.3s ease;
+}
+
+.btn_8:hover {
+    transform: translatey(-5px);
+}
+
+.head_10 {
+    color: rgb(3, 110, 110);
+    margin-top: 100px;
+    background-color: rgb(195, 211, 211);
+    width: 147px;
+    /* margin-left: 585px; */
+}
+
+.maindiv_5 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.head_11 {
+    color: rgb(3, 110, 110);
+}
+
+.maindiv_6 {
+    margin-top: 100px;
+}
+
+.para_9 {
+    color: rgb(82, 80, 80);
+    font-weight: 200px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.icon_4 {
+    font-size: 35px;
+    margin-top: 30px;
+    color: rgb(3, 110, 110);
+    background-color: rgb(195, 211, 211);
+    width: 55px;
+    transition: transform 0.3s ease;
+}
+
+.icon_4:hover {
+    background-color: rgb(3, 110, 110);
+    color: white;
+    transform: translatey(-5px);
+}
+
+.head_12 {
+    color: rgb(3, 110, 110);
+    margin-top: 30px;
+}
+
+.top_posi {
+    position: absolute;
+    z-index: 1;
+    width: 50%;
+}
+
+.img_3 {
+    /* position: absolute; */
+    margin-top: 150px;
+}
+
+.head_13 {
+    color: rgb(3, 110, 110);
+}
+
+.head_13 {
+    color: rgb(3, 110, 110);
+    background-color: rgb(195, 211, 211);
+    width: 83px;
+    /* margin-left: 620px; */
+    margin-top: 100px;
+}
+
+.div_10 {
+    background-color: rgb(5, 141, 141);
+    width: 180px;
+    position: absolute;
+    /* margin-left: 420px; */
+    margin-top: 640px;
+    margin-left: 400px;
+}
+
+.span_10 {
+    padding-left: 30px;
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.div_11 {
+    font-size: 17px;
+}
+
+.img_4 {
+    position: relative;
+}
+
+.icon_5 {
+    position: absolute;
+    z-index: 1;
+    margin-top: -50px;
+    visibility: hidden;
+    margin-left: 11%;
+    /* text-align: center; */
+}
+
+.icon_div {
+    background-color: rgb(5, 141, 141);
+    color: white;
+    /* visibility: hidden; */
+}
+
+/* .icon_div:hover{
+ visibility: collapse;
+} */
+.cont_card {
+    z-index: 3;
+}
+
+.main_icon {
+    color: rgb(3, 97, 97);
+}
+
+.maindiv_8 {
+    transition: transform 0.3s ease;
+}
+
+.maindiv_8:hover .icon_5 {
+    /* transition: transform 0.3s ease;
+     transform: translatey(-5px); */
+    visibility: visible;
+}
+
+.maindiv_8:hover {
+    /* transition: transform 0.3s ease; */
+    transform: translatey(-5px);
+}
+.mainimg_1:hover{
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);
+}
+.icon_6{
+    color: yellow;
+}
+.maindiv_9{
+    border: 2px rgb(230, 227, 227) solid;
+     transition: transform 0.3s ease;
+}
+.maindiv_9:hover{
+    transform: translatey(-5px);
+}
+
+.para_10{
+    width: 480px;
+}
+.img_5{
+    width: 50px;
+    border: 2px rgb(139, 202, 202) solid;
+}
+.head_14{
+    color: teal;
+}
+.main_icon1{
+    color: rgb(176, 219, 219);
+     padding-left: 120px;
+    font-size: 30px;
+}
+.switch_1{
+    text-align: center !important;
+}
+ .col_1{
+    border: 2px rgb(220, 236, 236) solid;
+      transition: transform 0.3s ease;
+ }  
+ .col_1:hover{
+    transform: translatey(-5px);
+ }
+ .head_15{
+    color: teal;
+ }
+ .btn_9{
+    color: teal;
+    border: 1px teal solid;
+    background-color: white;
+    width: 200px;
+ }
+ .btn_9:hover{
+    background-color: teal;
+    color: white;
+ }
+ .col_2{
+    border: 2px teal solid;
+ }
+ .anchor_1{
+    color: teal;
+ }
+ .para_11{
+    color: rgb(4, 116, 116);
+ }
+ .icon_7{
+    color: teal;
+    font-size: 45px;
+    text-align: center;
+    /* display: block; */
+ }
+ .col_3{
+    border: 2px rgb(228, 220, 220) solid;
+    margin-top: 100px;
+ }
+ .para_13{
+    color: rgb(148, 143, 143);
+    font-size: 18px;
+ }
+ .btn_10{
+    background-color: teal;
+    color: white;
+ }
+ .btn_10:hover{
+    background-color: rgb(9, 150, 150);
+ }
+ .col_4{
+    border: 4px rgb(253, 255, 255) solid;
+    border-top-color: teal;
+ }
+ .icon_8{
+    color: teal;
+ }
+ .icon_div1{
+    color: teal;
+ }
+ .col_5{
+    border: 4px rgb(241, 243, 243) solid;
+    border-top-color: teal;
+ }
+ .inp_2{
+    box-sizing: border-box;
+    padding-bottom: 100px;
+    padding-left: 200px;
+ }
+ .para_14{
+    color: teal;
+ }
+ .button_11{
+    background-color: teal;
+    color: white;
+ }
+ .col_6{
+    color: teal;
+ }
+ .icon_div2{
+    color: rgb(59, 52, 52);
+    border: 2px rgb(105, 103, 103) solid;
+ }
+ .boot_1{
+    color: teal;
+ }
